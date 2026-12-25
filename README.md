@@ -46,6 +46,10 @@ it. No value or bound for `k = 17` was located on the problem page, in
 submission zp4hsg, or in web/OEIS searches on 24 December 2026; no claim
 of absolute bibliographic novelty is made.
 
+## Prior work
+
+The identical set, with a claim that diameter 66 is exact, was posted about six hours before this submission in rolottr/erdos-158-b2-2-frontier. Credit for priority goes there; this repository is an independent confirmation.
+
 ## License
 
 MIT. Copyright (c) 2026 Aleznox.
